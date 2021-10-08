@@ -40,6 +40,7 @@
 
 ## 📌Bulma
 - Bulma의 드롭다운 메뉴 사용법
+HTML
 ```html
 <div onclick="dpmenu()" class = "dropdown" >
     <div class="dropdown-menu" id="dropdown-menu3" role="menu">
@@ -51,7 +52,7 @@
     </div>
 </div>
 ```
-
+javascript
 ```javascript
 function dpmenu(){
     if($(".dropdown").hasClass("is-active"))
