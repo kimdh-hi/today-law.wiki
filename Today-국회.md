@@ -39,6 +39,31 @@
 # Front-end
 
 ## 📌Bulma
+- Bulma의 드롭다운 메뉴 사용법
+```html
+<div onclick="dpmenu()" class = "dropdown" >
+    <div class="dropdown-menu" id="dropdown-menu3" role="menu">
+        <div class="dropdown-content">
+            <a href="#" class="dropdown-item">
+                Home메뉴
+            </a>
+        </div>
+    </div>
+</div>
+```
+
+```javascript
+function dpmenu(){
+    if($(".dropdown").hasClass("is-active"))
+    {
+        $(".dropdown").removeClass("is-active")
+    }
+    else
+    {
+        $(".dropdown").addClass("is-active")
+    }
+}
+```
 
 ## 📌Ajax
 
