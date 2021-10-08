@@ -39,7 +39,7 @@
 # Front-end
 
 ## 📌Bulma
-- Bulma의 드롭다운 메뉴 사용법
+- Bulma의 드롭다운 메뉴 사용법  
 HTML
 ```html
 <div onclick="dpmenu()" class = "dropdown" >
