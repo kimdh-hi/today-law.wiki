@@ -69,3 +69,24 @@ function dpmenu(){
 ## 📌Ajax
 
 ## 📌 Jquery
+
+# AWS
+
+## EC2 접속하기
+```bash
+ssh -i 키페어 ubuntu@AWS에적힌아이피
+```
+
+## nobup 설정
+SSH 접속을 끊어도 서버가 계속 돌게 하기
+```bash
+nohup python app.py &
+```
+서버 종료하기
+```bash
+# 아래 명령어로 미리 pid 값(프로세스 번호)을 본다
+ps -ef | grep 'app.py'
+
+# 아래 명령어로 특정 프로세스를 죽인다
+kill -9 [pid값]
+```
