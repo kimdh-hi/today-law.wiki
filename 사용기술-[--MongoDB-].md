@@ -22,6 +22,7 @@ db.collections.insert_many({key1:value1, key2:value2}, {key1:value1, key2:value2
 
 ##### Read (find)
 ```py
+# '_id':False : _id는 가져오지 않는다. (Json포맷으로 변환하려면 _id 값은 False로 세팅해줘야 한다.)
 db.collections.find_one({'조건1_key':'조건1_value'}, {'_id':False})
 
 list(db.colections.find({},{'_id':False}))
